@@ -1,0 +1,854 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header {
+  width: 100%;
+  .container {
+    width: 100%;
+    height: auto;
+    .top {
+      width: 100%;
+      padding: 20px 0;
+      background-color: rgb(248, 249, 250);
+      .topColor {
+        width: 75%;
+        margin: 0 auto;
+        height: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 16px;
+        .logo {
+          width: 30%;
+          height: auto;
+
+          i {
+            font-size: 28px;
+          }
+        }
+        .contact {
+          width: 40%;
+          height: auto;
+          display: flex;
+          justify-content: space-around;
+          span {
+            font-size: 18px;
+            i {
+              font-size: 20px;
+              color: rgb(186, 71, 12);
+            }
+          }
+        }
+      }
+    }
+    .bottom {
+      background-color: white;
+
+      .bottomUnder {
+        width: 80%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 0 auto;
+        padding-bottom: 10px;
+        .bottomLeft {
+          display: flex;
+          justify-content: center;
+          align-items: end;
+          gap: 3px;
+          position: relative;
+          width: 20%;
+          height: auto;
+          h1 {
+            font-family: $main-font-family;
+            font-size: 40px;
+            font-weight: 900;
+            line-height: 48px;
+          }
+
+          span {
+            font-size: 70px;
+            color: orangered;
+            position: relative;
+            right: 5px;
+            top: 7px;
+          }
+        }
+        nav {
+          width: 50%;
+          margin-top: 24px;
+          ul {
+            display: flex;
+            width: 100%;
+            align-items: center;
+            justify-content: space-around;
+            list-style: none;
+            .color {
+              color: rgb(226, 127, 77);
+            }
+            li {
+              a {
+                text-decoration: none;
+                font-family: $main-font-family;
+                font-size: 16px;
+                font-weight: 400;
+                &:hover {
+                  color: rgb(226, 127, 77);
+                }
+              }
+            }
+          }
+        }
+      }
+      .privateIcon {
+        font-size: 20px;
+        margin-top: 24px;
+        display: none;
+      }
+    }
+  }
+}
+#backImg {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url(/assets/image/hero_2.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+
+  .container {
+    width: 40%;
+    height: auto;
+    position: relative;
+    left: 100px;
+    .yazi {
+      width: 100%;
+      height: auto;
+      h2 {
+        font-family: $main-font-family;
+        font-size: 80px;
+        line-height: 96px;
+        color: white;
+        font-weight: 900;
+      }
+      p {
+        font-family: $main-font-family;
+        font-size: 20px;
+        line-height: 30px;
+        color: white;
+        font-weight: 300;
+        margin: 24px 0;
+      }
+      .btn {
+        width: 70%;
+        margin: 8px;
+        button {
+          font-family: $main-font-family;
+          font-size: 12px;
+          line-height: 18px;
+          font-weight: 900;
+          border: 3px solid white;
+        }
+        .btnTransparent {
+          padding: 15px 25px;
+          margin: 0 5px;
+          background-color: transparent;
+          color: white;
+          &:hover {
+            color: black;
+            background-color: white;
+          }
+        }
+        .white {
+          padding: 15px 25px;
+          margin: 0 5px;
+          color: black;
+          background-color: white;
+          &:hover {
+            color: white;
+            background-color: transparent;
+          }
+        }
+      }
+    }
+  }
+}
+#products {
+  width: 100%;
+  margin-top: 32px;
+  .container {
+    width: 70%;
+    height: auto;
+    margin: 0 auto;
+    .containerTop {
+      text-align: center;
+      span {
+        font-family: $main-font-family;
+        font-size: 13px;
+        line-height: 16px;
+        color: rgb(173, 181, 189);
+        font-weight: 700;
+      }
+      h2 {
+        font-family: $main-font-family;
+        font-size: 40px;
+        line-height: 48px;
+        font-weight: 900;
+        margin: 24px 0;
+      }
+      p {
+        font-family: $main-font-family;
+        width: 48%;
+        margin: 0 auto;
+        font-size: 16px;
+        font-weight: 27px;
+        font-weight: 400;
+        color: rgb(128, 128, 128);
+      }
+    }
+    .containerBottom {
+      width: 100%;
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      .card {
+        width: 30%;
+        height: auto;
+        &:hover img {
+          transform: scale(1.1);
+        }
+        .img {
+          width: 100%;
+          display: flex;
+          align-items: center;
+          justify-content: space-around;
+          flex-direction: column;
+          overflow: hidden;
+          img {
+            width: 100%;
+            height: auto;
+            transition: transform 0.5s ease;
+          }
+        }
+        .yazi {
+          text-align: center;
+          span {
+            font-size: 18px;
+            font-weight: 500;
+            line-height: 22px;
+            font-family: $main-font-family;
+            &:hover {
+              color: rgb(241, 104, 33);
+            }
+          }
+          .icon {
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+            .star {
+              color: rgb(241, 104, 33);
+              font-size: 20px;
+            }
+            .heart {
+              color: rgb(241, 104, 33);
+              font-size: 20px;
+            }
+          }
+          p {
+            font-family: $main-font-family;
+            width: 95%;
+            font-size: 16px;
+            font-weight: 27px;
+            font-weight: 400;
+            color: rgb(128, 128, 128);
+            margin: 15px 0;
+          }
+          .btn {
+            width: 50%;
+            margin: 0 auto;
+            button {
+              padding: 5px 15px;
+              font-weight: 400;
+              font-size: 16px;
+              font-family: $main-font-family;
+            }
+            .black {
+              background-color: black;
+              color: white;
+              &:hover {
+                background-color: white;
+                border: 2px solid black;
+                color: black;
+              }
+            }
+            .white {
+              background-color: white;
+              border: 2px solid black;
+
+              &:hover {
+                background-color: black;
+                color: white;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+#team {
+  width: 100%;
+  margin-top: 32px;
+  .container {
+    width: 70%;
+    margin: 0 auto;
+    .top {
+      width: 20%;
+      margin: 0 auto;
+      text-align: center;
+      span {
+        font-family: $main-font-family;
+        font-size: 13px;
+        line-height: 16px;
+        color: rgb(173, 181, 189);
+        font-weight: 700;
+      }
+      h2 {
+        font-family: $main-font-family;
+        font-size: 40px;
+        line-height: 48px;
+        font-weight: 900;
+        margin: 16px 0;
+      }
+    }
+    .bottom {
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      .card {
+        width: 30%;
+        text-align: center;
+        .img {
+          width: 100%;
+          height: auto;
+          img {
+            width: 100%;
+          }
+        }
+        .yazi {
+          width: 100%;
+          h5 {
+            margin: 10px 0;
+            color: rgb(128, 128, 128);
+            font-size: 18px;
+            line-height: 22px;
+            font-weight: 500;
+            font-family: $main-font-family;
+          }
+          span {
+            font-family: $main-font-family;
+            font-size: 15px;
+            line-height: 16px;
+            color: rgb(173, 181, 189);
+            font-weight: 300;
+          }
+          p {
+            font-family: $main-font-family;
+            width: 95%;
+            font-size: 16px;
+            font-weight: 27px;
+            font-weight: 400;
+            color: rgb(128, 128, 128);
+            margin: 15px 0;
+          }
+          .icons {
+            width: 50%;
+            margin: 0 auto;
+            i {
+              font-size: 20px;
+              color: grey;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+#special {
+  width: 100%;
+  margin-top: 32px;
+  .service {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+      font-family: $main-font-family;
+
+    .service_tittle {
+      width: 30%;
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      justify-content: center;
+      align-items: center;
+      font-family: "Mulish";
+      margin-top: 30px;
+
+      h3 {
+        font-size: 13px;
+        font-weight: 700;
+        line-height: 16px;
+        color: darkgray;
+      }
+
+      h2 {
+        font-size: 40px;
+        font-weight: 900;
+        line-height: 48px;
+      }
+    }
+  }
+
+  .service_row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 90%;
+    gap: 30px;
+    margin-top: 40px;
+
+    .card {
+      display: flex;
+      gap: 10px;
+
+      span {
+        color: orange;
+
+        i {
+          font-size: 48px;
+        }
+      }
+    }
+
+    .text {
+      font-family: "Mulish";
+      justify-content: center;
+
+      h3 {
+        font-size: 20px;
+        font-weight: 500;
+        line-height: 24px;
+        margin-bottom: 5px;
+      }
+
+      p {
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 27px;
+        margin-bottom: 5px;
+      }
+
+      a {
+        color: orange;
+      }
+    }
+  }
+}
+
+#people {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin: 40px 0;
+
+  .people_tittle {
+    h3 {
+      font-size: 14px;
+      font-weight: 700;
+      color: rgb(173, 181, 189);
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 40px;
+      font-weight: 900;
+      margin-bottom: 40px;
+    }
+  }
+
+  .Testimonials {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    img {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-family: $main-font-family;
+      width: 95%;
+      font-size: 20px;
+      font-weight: 27px;
+      font-weight: 400;
+      color: rgb(128, 128, 128);
+      margin: 15px 0;
+
+      &:last-child {
+        font-weight: 700;
+        color: #000;
+      }
+    }
+    span {
+      font-family: $main-font-family;
+      font-size: 23px;
+      font-weight: 27px;
+      font-weight: 400;
+    }
+  }
+}
+footer {
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  margin-bottom: 20px;
+}
+
+@media screen and (min-width: 300px) and (max-width: 576px) {
+  header {
+    width: 100%;
+    .container {
+      width: 90%;
+      .topColor {
+        width: 100%;
+        .logo {
+          display: flex;
+          gap: 10px;
+          width: 100%;
+          height: auto;
+        }
+        .contact {
+          span {
+            display: none;
+          }
+        }
+      }
+      .bottom {
+        width: 100%;
+        height: auto;
+        margin-left: 20px;
+        .bottomUnder {
+          margin-left: 32px;
+          nav {
+            ul {
+              display: none;
+            }
+          }
+          .privateIcon {
+            display: block;
+          }
+          h1 {
+            margin-left: 32px;
+            font-family: $main-font-family;
+            font-size: 20px;
+            font-weight: 600;
+            line-height: 48px;
+          }
+        }
+      }
+    }
+  }
+  #backImg {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: start;
+    .container {
+      width: 100%;
+      height: auto;
+      margin: 28px;
+      position: static;
+      .yazi {
+        width: 90%;
+        height: auto;
+        text-align: start;
+        h2 {
+          font-size: 20px;
+        }
+        p {
+          font-size: 18px;
+          line-height: 20px;
+        }
+        .btn {
+          button {
+            width: 100%;
+          }
+          .btnTransparent {
+            margin-bottom: 5px;
+          }
+        }
+      }
+    }
+  }
+  #products {
+    width: 100%;
+    .container {
+      width: 100%;
+      height: auto;
+      .containerTop {
+        width: 100%;
+        height: auto;
+        h2 {
+          font-family: $main-font-family;
+          font-size: 20px;
+          line-height: 30px;
+          font-weight: 600;
+          margin: 16px 0;
+        }
+        p {
+          width: 70%;
+          font-size: 13px;
+          font-weight: 15px;
+          font-weight: 400;
+        }
+      }
+      .containerBottom {
+        width: 100%;
+        height: auto;
+        .card {
+          width: 100%;
+          height: auto;
+          .yazi {
+            width: 100%;
+            height: auto;
+            .btn {
+              width: 100%;
+              height: auto;
+            }
+          }
+        }
+      }
+    }
+  }
+  #team {
+    width: 100%;
+    .container {
+      width: 100%;
+      .top {
+        width: 100%;
+        h2 {
+          font-size: 20px;
+          font-weight: 600;
+        }
+      }
+      .bottom {
+        width: 100%;
+        height: auto;
+        .card {
+          width: 100%;
+        }
+      }
+    }
+  }
+  #special {
+    width: 100%;
+    .service {
+      width: 100%;
+      height: auto;
+      .service_tittle {
+        width: 100%;
+        height: auto;
+        h2 {
+          font-size: 20px;
+          font-weight: 900;
+        }
+      }
+      .service_row {
+        height: auto;
+        width: 100%;
+        .card {
+          width: 100%;
+          height: auto;
+        }
+      }
+    }
+  }
+}
+@media screen and (min-width: 576px) and (max-width: 768px) {
+  header {
+    width: 100%;
+    .container {
+      width: 90%;
+      .topColor {
+        width: 100%;
+        .logo {
+          display: flex;
+          gap: 10px;
+          width: 100%;
+          height: auto;
+        }
+        .contact {
+          span {
+            display: none;
+          }
+        }
+      }
+      .bottom {
+        width: 100%;
+        height: auto;
+        margin-left: 20px;
+        .bottomUnder {
+          margin-left: 32px;
+          nav {
+            ul {
+              display: none;
+            }
+          }
+          .privateIcon {
+            display: block;
+          }
+          h1 {
+            margin-left: 32px;
+            font-family: $main-font-family;
+            font-size: 20px;
+            font-weight: 600;
+            line-height: 48px;
+          }
+        }
+      }
+    }
+  }
+  #backImg {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: start;
+    .container {
+      width: 100%;
+      height: auto;
+      margin: 28px;
+      position: static;
+      .yazi {
+        width: 90%;
+        height: auto;
+        text-align: start;
+        h2 {
+          font-size: 20px;
+        }
+        p {
+          font-size: 18px;
+          line-height: 20px;
+        }
+        .btn {
+          button {
+            width: 100%;
+          }
+          .btnTransparent {
+            margin-bottom: 5px;
+          }
+        }
+      }
+    }
+  }
+  #products {
+    width: 100%;
+    .container {
+      width: 100%;
+      height: auto;
+      .containerTop {
+        width: 100%;
+        height: auto;
+        h2 {
+          font-family: $main-font-family;
+          font-size: 20px;
+          line-height: 30px;
+          font-weight: 600;
+          margin: 16px 0;
+        }
+        p {
+          width: 70%;
+          font-size: 13px;
+          font-weight: 15px;
+          font-weight: 400;
+        }
+      }
+      .containerBottom {
+        width: 100%;
+        height: auto;
+        .card {
+          width: 45%;
+          height: auto;
+          .yazi {
+            width: 100%;
+            height: auto;
+            .btn {
+              width: 100%;
+              height: auto;
+            }
+          }
+        }
+      }
+    }
+  }
+  #team {
+    width: 100%;
+    .container {
+      width: 100%;
+      .top {
+        width: 100%;
+        h2 {
+          font-size: 20px;
+          font-weight: 600;
+        }
+      }
+      .bottom {
+        width: 100%;
+        height: auto;
+        .card {
+          width: 45%;
+        }
+      }
+    }
+  }
+  #special {
+    width: 100%;
+    .service {
+      width: 100%;
+      height: auto;
+      .service_tittle {
+        width: 100%;
+        height: auto;
+        h2 {
+          font-size: 20px;
+          font-weight: 900;
+        }
+      }
+      .service_row {
+        height: auto;
+        width: 100%;
+        .card {
+          width: 45%;
+          height: auto;
+        }
+      }
+    }
+  }
+}

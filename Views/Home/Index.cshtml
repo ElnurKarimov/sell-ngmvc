@@ -1,0 +1,271 @@
+﻿
+@model HomeViewModel
+    <main>
+        <section id="backImg">
+            <div class="container">
+                <div class="yazi">
+                    <h2>Shop With Us</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Laboriosam assumenda ea quo cupiditate facere deleniti fuga
+                        officia.
+                    </p>
+                    <div class="btn">
+                        <button class="btnTransparent">SHOP NOW</button>
+                        <button class="white">CLUB MEMBERSHIP</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="products">
+            <div class="container">
+                <div class="containerTop">
+                    <span>Popular Products</span>
+                    <h2>Our Products</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Repudiandae nostrum natus excepturi fuga ullam accusantium vel ut
+                        eveniet aut consequatur laboriosam ipsam.
+                    </p>
+                </div>
+                <div class="containerBottom">
+                    <div class="card">
+                        <div class="img">
+                            <img src="~/assets/image/model_1_bg.jpg" alt="" />
+                        </div>
+                        <div class="yazi">
+                            <span>Wild West Hoodie </span>
+                            <div class="icon">
+                                <i class="fa-solid fa-star star"></i><span>5.0</span>
+                                <i class="fa-solid fa-heart heart"></i><span>29</span>
+                            </div>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+                            <div class="btn">
+                                <button class="black">CART</button>
+                                <button class="white">VIEW</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="img">
+                            <img src="~/assets/image/model_2_bg.jpg" alt="" />
+                        </div>
+                        <div class="yazi">
+                            <span>Wild West Hoodie </span>
+                            <div class="icon">
+                                <i class="fa-solid fa-star star"></i><span>5.0</span>
+                                <i class="fa-solid fa-heart heart"></i><span>29</span>
+                            </div>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+                            <div class="btn">
+                                <button class="black">CART</button>
+                                <button class="white">VIEW</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="img">
+                            <img src="~/assets/image/model_3_bg.jpg" alt="" />
+                        </div>
+                        <div class="yazi">
+                            <span>Wild West Hoodie </span>
+                            <div class="icon">
+                                <i class="fa-solid fa-star star"></i><span>5.0</span>
+                                <i class="fa-solid fa-heart heart"></i><span>29</span>
+                            </div>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+                            <div class="btn">
+                                <button class="black">CART</button>
+                                <button class="white">VIEW</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="img">
+                            <img src="~/assets/image/model_4_bg.jpg" alt="" />
+                        </div>
+                        <div class="yazi">
+                            <span>Wild West Hoodie </span>
+                            <div class="icon">
+                                <i class="fa-solid fa-star star"></i><span>5.0</span>
+                                <i class="fa-solid fa-heart heart"></i><span>29</span>
+                            </div>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+                            <div class="btn">
+                                <button class="black">CART</button>
+                                <button class="white">VIEW</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="img">
+                            <img src="~/assets/image/model_5_bg.jpg" alt="" />
+                        </div>
+                        <div class="yazi">
+                            <span>Wild West Hoodie </span>
+                            <div class="icon">
+                                <i class="fa-solid fa-star star"></i><span>5.0</span>
+                                <i class="fa-solid fa-heart heart"></i><span>29</span>
+                            </div>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+                            <div class="btn">
+                                <button class="black">CART</button>
+                                <button class="white">VIEW</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="img">
+                            <img src="~/assets/image/product_1_bg.jpg" alt="" />
+                        </div>
+                        <div class="yazi">
+                            <span>Wild West Hoodie </span>
+                            <div class="icon">
+                                <i class="fa-solid fa-star star"></i><span>5.0</span>
+                                <i class="fa-solid fa-heart heart"></i><span>29</span>
+                            </div>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+                            <div class="btn">
+                                <button class="black">CART</button>
+                                <button class="white">VIEW</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="team">
+            <div class="container">
+                <div class="top">
+                    <span>TEAM</span>
+                    <h2>Leadership</h2>
+                </div>
+                <div class="bottom">
+                @foreach(var item in Model.Products)
+                {
+                    <div class="card">
+                        <div class="img">
+                            <img src="~/assets/image/@item.ProductImages.FirstOrDefault()?.ImageUrl alt="" />
+                        </div>
+                        <div class="yazi">
+                            <h5>@item.Name</h5>
+                            <span>@item.Category.Name </span>
+                            <p>
+                             @item.Description
+                            </p>
+                            <div class="icons">
+                                <i class="fa-brands fa-facebook"></i>
+                                <i class="fa-brands fa-twitter"></i>
+                                <i class="fa-brands fa-instagram"></i>
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </div>
+                        </div>
+                    </div>
+                }
+                </d>
+            </div>
+        </section>
+        <section id="special">
+            <div class="service">
+                <div class="service_tittle">
+                    <h3>Our Services</h3>
+                    <h2>We Offer Services</h2>
+                </div>
+                <div class="service_row">
+                    <div class="card">
+                        <span><i class="fa-solid fa-chart-pie"></i></span>
+                        <div class="text">
+                            <h3>Business Consulting</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                Perferendis quis molestiae vitae eligendi at.
+                            </p>
+                            <a href="">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <span>
+                            <i class="fa-solid fa-delete-left"></i>
+                        </span>
+                        <div class="text">
+                            <h3>Market Analysis</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                Perferendis quis molestiae vitae eligendi at.
+                            </p>
+                            <p><a href="">Learn More</a></p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <span>
+                            <i class="fa-regular fa-clock"></i>
+                        </span>
+                        <div class="text">
+                            <h3>User Monitoring</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                Perferendis quis molestiae vitae eligendi at.
+                            </p>
+                            <p><a href="">Learn More</a></p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <span>
+                            <i class="fa-solid fa-thumbs-up"></i>
+                        </span>
+                        <div class="text">
+                            <h3>Seller Consulting</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                Perferendis quis molestiae vitae eligendi at.
+                            </p>
+                            <p><a href="">Learn More</a></p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <span>
+                            <i class="fa-solid fa-briefcase"></i>
+                        </span>
+                        <div class="text">
+                            <h3>Financial Investment</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                Perferendis quis molestiae vitae eligendi at.
+                            </p>
+                            <p><a href="">Learn More</a></p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <span>
+                            <i class="fa-solid fa-cloud"></i>
+                        </span>
+                        <div class="text">
+                            <h3>Financial Management</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                Perferendis quis molestiae vitae eligendi at.
+                            </p>
+                            <p><a href="">Learn More</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="people">
+            <div class="people_tittle">
+                <h3>People Says</h3>
+                <h2>Testimonials</h2>
+            </div>
+            <div class="Testimonials">
+                <img src="assets/image/person_2.jpg" alt="" />
+                <p>
+                    “Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Consectetur unde reprehenderit aperiam quaerat fugiat repudiandae
+                    explicabo animi minima fuga beatae illum eligendi incidunt
+                    consequatur. Amet dolores excepturi earum unde iusto.”
+                </p>
+                <span>Robert Aguilar</span>
+            </div>
+        </section>
+    </main>
+   

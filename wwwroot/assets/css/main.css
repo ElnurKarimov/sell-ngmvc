@@ -1,0 +1,822 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  width: 100%;
+}
+header .container {
+  width: 100%;
+  height: auto;
+}
+header .container .top {
+  width: 100%;
+  padding: 20px 0;
+  background-color: rgb(248, 249, 250);
+}
+header .container .top .topColor {
+  width: 75%;
+  margin: 0 auto;
+  height: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+}
+header .container .top .topColor .logo {
+  width: 30%;
+  height: auto;
+}
+header .container .top .topColor .logo i {
+  font-size: 28px;
+}
+header .container .top .topColor .contact {
+  width: 40%;
+  height: auto;
+  display: flex;
+  justify-content: space-around;
+}
+header .container .top .topColor .contact span {
+  font-size: 18px;
+}
+header .container .top .topColor .contact span i {
+  font-size: 20px;
+  color: rgb(186, 71, 12);
+}
+header .container .bottom {
+  background-color: white;
+}
+header .container .bottom .bottomUnder {
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  padding-bottom: 10px;
+}
+header .container .bottom .bottomUnder .bottomLeft {
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  gap: 3px;
+  position: relative;
+  width: 20%;
+  height: auto;
+}
+header .container .bottom .bottomUnder .bottomLeft h1 {
+  font-family: "Mulish";
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 48px;
+}
+header .container .bottom .bottomUnder .bottomLeft span {
+  font-size: 70px;
+  color: orangered;
+  position: relative;
+  right: 5px;
+  top: 7px;
+}
+header .container .bottom .bottomUnder nav {
+  width: 50%;
+  margin-top: 24px;
+}
+header .container .bottom .bottomUnder nav ul {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-around;
+  list-style: none;
+}
+header .container .bottom .bottomUnder nav ul .color {
+  color: rgb(226, 127, 77);
+}
+header .container .bottom .bottomUnder nav ul li a {
+  text-decoration: none;
+  font-family: "Mulish";
+  font-size: 16px;
+  font-weight: 400;
+}
+header .container .bottom .bottomUnder nav ul li a:hover {
+  color: rgb(226, 127, 77);
+}
+header .container .bottom .privateIcon {
+  font-size: 20px;
+  margin-top: 24px;
+  display: none;
+}
+
+#backImg {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(/assets/image/hero_2.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+}
+#backImg .container {
+  width: 40%;
+  height: auto;
+  position: relative;
+  left: 100px;
+}
+#backImg .container .yazi {
+  width: 100%;
+  height: auto;
+}
+#backImg .container .yazi h2 {
+  font-family: "Mulish";
+  font-size: 80px;
+  line-height: 96px;
+  color: white;
+  font-weight: 900;
+}
+#backImg .container .yazi p {
+  font-family: "Mulish";
+  font-size: 20px;
+  line-height: 30px;
+  color: white;
+  font-weight: 300;
+  margin: 24px 0;
+}
+#backImg .container .yazi .btn {
+  width: 70%;
+  margin: 8px;
+}
+#backImg .container .yazi .btn button {
+  font-family: "Mulish";
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 900;
+  border: 3px solid white;
+}
+#backImg .container .yazi .btn .btnTransparent {
+  padding: 15px 25px;
+  margin: 0 5px;
+  background-color: transparent;
+  color: white;
+}
+#backImg .container .yazi .btn .btnTransparent:hover {
+  color: black;
+  background-color: white;
+}
+#backImg .container .yazi .btn .white {
+  padding: 15px 25px;
+  margin: 0 5px;
+  color: black;
+  background-color: white;
+}
+#backImg .container .yazi .btn .white:hover {
+  color: white;
+  background-color: transparent;
+}
+
+#products {
+  width: 100%;
+  margin-top: 32px;
+}
+#products .container {
+  width: 70%;
+  height: auto;
+  margin: 0 auto;
+}
+#products .container .containerTop {
+  text-align: center;
+}
+#products .container .containerTop span {
+  font-family: "Mulish";
+  font-size: 13px;
+  line-height: 16px;
+  color: rgb(173, 181, 189);
+  font-weight: 700;
+}
+#products .container .containerTop h2 {
+  font-family: "Mulish";
+  font-size: 40px;
+  line-height: 48px;
+  font-weight: 900;
+  margin: 24px 0;
+}
+#products .container .containerTop p {
+  font-family: "Mulish";
+  width: 48%;
+  margin: 0 auto;
+  font-size: 16px;
+  font-weight: 27px;
+  font-weight: 400;
+  color: rgb(128, 128, 128);
+}
+#products .container .containerBottom {
+  width: 100%;
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+#products .container .containerBottom .card {
+  width: 30%;
+  height: auto;
+}
+#products .container .containerBottom .card:hover img {
+  transform: scale(1.1);
+}
+#products .container .containerBottom .card .img {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+  overflow: hidden;
+}
+#products .container .containerBottom .card .img img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.5s ease;
+}
+#products .container .containerBottom .card .yazi {
+  text-align: center;
+}
+#products .container .containerBottom .card .yazi span {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 22px;
+  font-family: "Mulish";
+}
+#products .container .containerBottom .card .yazi span:hover {
+  color: rgb(241, 104, 33);
+}
+#products .container .containerBottom .card .yazi .icon {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+#products .container .containerBottom .card .yazi .icon .star {
+  color: rgb(241, 104, 33);
+  font-size: 20px;
+}
+#products .container .containerBottom .card .yazi .icon .heart {
+  color: rgb(241, 104, 33);
+  font-size: 20px;
+}
+#products .container .containerBottom .card .yazi p {
+  font-family: "Mulish";
+  width: 95%;
+  font-size: 16px;
+  font-weight: 27px;
+  font-weight: 400;
+  color: rgb(128, 128, 128);
+  margin: 15px 0;
+}
+#products .container .containerBottom .card .yazi .btn {
+  width: 50%;
+  margin: 0 auto;
+}
+#products .container .containerBottom .card .yazi .btn button {
+  padding: 5px 15px;
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Mulish";
+}
+#products .container .containerBottom .card .yazi .btn .black {
+  background-color: black;
+  color: white;
+}
+#products .container .containerBottom .card .yazi .btn .black:hover {
+  background-color: white;
+  border: 2px solid black;
+  color: black;
+}
+#products .container .containerBottom .card .yazi .btn .white {
+  background-color: white;
+  border: 2px solid black;
+}
+#products .container .containerBottom .card .yazi .btn .white:hover {
+  background-color: black;
+  color: white;
+}
+
+#team {
+  width: 100%;
+  margin-top: 32px;
+}
+#team .container {
+  width: 70%;
+  margin: 0 auto;
+}
+#team .container .top {
+  width: 20%;
+  margin: 0 auto;
+  text-align: center;
+}
+#team .container .top span {
+  font-family: "Mulish";
+  font-size: 13px;
+  line-height: 16px;
+  color: rgb(173, 181, 189);
+  font-weight: 700;
+}
+#team .container .top h2 {
+  font-family: "Mulish";
+  font-size: 40px;
+  line-height: 48px;
+  font-weight: 900;
+  margin: 16px 0;
+}
+#team .container .bottom {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+#team .container .bottom .card {
+  width: 30%;
+  text-align: center;
+}
+#team .container .bottom .card .img {
+  width: 100%;
+  height: auto;
+}
+#team .container .bottom .card .img img {
+  width: 100%;
+}
+#team .container .bottom .card .yazi {
+  width: 100%;
+}
+#team .container .bottom .card .yazi h5 {
+  margin: 10px 0;
+  color: rgb(128, 128, 128);
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: 500;
+  font-family: "Mulish";
+}
+#team .container .bottom .card .yazi span {
+  font-family: "Mulish";
+  font-size: 15px;
+  line-height: 16px;
+  color: rgb(173, 181, 189);
+  font-weight: 300;
+}
+#team .container .bottom .card .yazi p {
+  font-family: "Mulish";
+  width: 95%;
+  font-size: 16px;
+  font-weight: 27px;
+  font-weight: 400;
+  color: rgb(128, 128, 128);
+  margin: 15px 0;
+}
+#team .container .bottom .card .yazi .icons {
+  width: 50%;
+  margin: 0 auto;
+}
+#team .container .bottom .card .yazi .icons i {
+  font-size: 20px;
+  color: grey;
+}
+
+#special {
+  width: 100%;
+  margin-top: 32px;
+}
+#special .service {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  font-family: "Mulish";
+}
+#special .service .service_tittle {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  font-family: "Mulish";
+  margin-top: 30px;
+}
+#special .service .service_tittle h3 {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 16px;
+  color: darkgray;
+}
+#special .service .service_tittle h2 {
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 48px;
+}
+#special .service_row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: 90%;
+  gap: 30px;
+  margin-top: 40px;
+}
+#special .service_row .card {
+  display: flex;
+  gap: 10px;
+}
+#special .service_row .card span {
+  color: orange;
+}
+#special .service_row .card span i {
+  font-size: 48px;
+}
+#special .service_row .text {
+  font-family: "Mulish";
+  justify-content: center;
+}
+#special .service_row .text h3 {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 24px;
+  margin-bottom: 5px;
+}
+#special .service_row .text p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 27px;
+  margin-bottom: 5px;
+}
+#special .service_row .text a {
+  color: orange;
+}
+
+#people {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin: 40px 0;
+}
+#people .people_tittle h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: rgb(173, 181, 189);
+  margin-bottom: 10px;
+}
+#people .people_tittle h2 {
+  font-size: 40px;
+  font-weight: 900;
+  margin-bottom: 40px;
+}
+#people .Testimonials {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#people .Testimonials img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  margin-bottom: 20px;
+}
+#people .Testimonials p {
+  font-family: "Mulish";
+  width: 95%;
+  font-size: 20px;
+  font-weight: 27px;
+  font-weight: 400;
+  color: rgb(128, 128, 128);
+  margin: 15px 0;
+}
+#people .Testimonials p:last-child {
+  font-weight: 700;
+  color: #000;
+}
+#people .Testimonials span {
+  font-family: "Mulish";
+  font-size: 23px;
+  font-weight: 27px;
+  font-weight: 400;
+}
+
+footer {
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  margin-bottom: 20px;
+}
+
+@media screen and (min-width: 300px) and (max-width: 576px) {
+  header {
+    width: 100%;
+  }
+  header .container {
+    width: 90%;
+  }
+  header .container .topColor {
+    width: 100%;
+  }
+  header .container .topColor .logo {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    height: auto;
+  }
+  header .container .topColor .contact span {
+    display: none;
+  }
+  header .container .bottom {
+    width: 100%;
+    height: auto;
+    margin-left: 20px;
+  }
+  header .container .bottom .bottomUnder {
+    margin-left: 32px;
+  }
+  header .container .bottom .bottomUnder nav ul {
+    display: none;
+  }
+  header .container .bottom .bottomUnder .privateIcon {
+    display: block;
+  }
+  header .container .bottom .bottomUnder h1 {
+    margin-left: 32px;
+    font-family: "Mulish";
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 48px;
+  }
+  #backImg {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: start;
+  }
+  #backImg .container {
+    width: 100%;
+    height: auto;
+    margin: 28px;
+    position: static;
+  }
+  #backImg .container .yazi {
+    width: 90%;
+    height: auto;
+    text-align: start;
+  }
+  #backImg .container .yazi h2 {
+    font-size: 20px;
+  }
+  #backImg .container .yazi p {
+    font-size: 18px;
+    line-height: 20px;
+  }
+  #backImg .container .yazi .btn button {
+    width: 100%;
+  }
+  #backImg .container .yazi .btn .btnTransparent {
+    margin-bottom: 5px;
+  }
+  #products {
+    width: 100%;
+  }
+  #products .container {
+    width: 100%;
+    height: auto;
+  }
+  #products .container .containerTop {
+    width: 100%;
+    height: auto;
+  }
+  #products .container .containerTop h2 {
+    font-family: "Mulish";
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 600;
+    margin: 16px 0;
+  }
+  #products .container .containerTop p {
+    width: 70%;
+    font-size: 13px;
+    font-weight: 15px;
+    font-weight: 400;
+  }
+  #products .container .containerBottom {
+    width: 100%;
+    height: auto;
+  }
+  #products .container .containerBottom .card {
+    width: 100%;
+    height: auto;
+  }
+  #products .container .containerBottom .card .yazi {
+    width: 100%;
+    height: auto;
+  }
+  #products .container .containerBottom .card .yazi .btn {
+    width: 100%;
+    height: auto;
+  }
+  #team {
+    width: 100%;
+  }
+  #team .container {
+    width: 100%;
+  }
+  #team .container .top {
+    width: 100%;
+  }
+  #team .container .top h2 {
+    font-size: 20px;
+    font-weight: 600;
+  }
+  #team .container .bottom {
+    width: 100%;
+    height: auto;
+  }
+  #team .container .bottom .card {
+    width: 100%;
+  }
+  #special {
+    width: 100%;
+  }
+  #special .service {
+    width: 100%;
+    height: auto;
+  }
+  #special .service .service_tittle {
+    width: 100%;
+    height: auto;
+  }
+  #special .service .service_tittle h2 {
+    font-size: 20px;
+    font-weight: 900;
+  }
+  #special .service .service_row {
+    height: auto;
+    width: 100%;
+  }
+  #special .service .service_row .card {
+    width: 100%;
+    height: auto;
+  }
+}
+@media screen and (min-width: 576px) and (max-width: 768px) {
+  header {
+    width: 100%;
+  }
+  header .container {
+    width: 90%;
+  }
+  header .container .topColor {
+    width: 100%;
+  }
+  header .container .topColor .logo {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    height: auto;
+  }
+  header .container .topColor .contact span {
+    display: none;
+  }
+  header .container .bottom {
+    width: 100%;
+    height: auto;
+    margin-left: 20px;
+  }
+  header .container .bottom .bottomUnder {
+    margin-left: 32px;
+  }
+  header .container .bottom .bottomUnder nav ul {
+    display: none;
+  }
+  header .container .bottom .bottomUnder .privateIcon {
+    display: block;
+  }
+  header .container .bottom .bottomUnder h1 {
+    margin-left: 32px;
+    font-family: "Mulish";
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 48px;
+  }
+  #backImg {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: start;
+  }
+  #backImg .container {
+    width: 100%;
+    height: auto;
+    margin: 28px;
+    position: static;
+  }
+  #backImg .container .yazi {
+    width: 90%;
+    height: auto;
+    text-align: start;
+  }
+  #backImg .container .yazi h2 {
+    font-size: 20px;
+  }
+  #backImg .container .yazi p {
+    font-size: 18px;
+    line-height: 20px;
+  }
+  #backImg .container .yazi .btn button {
+    width: 100%;
+  }
+  #backImg .container .yazi .btn .btnTransparent {
+    margin-bottom: 5px;
+  }
+  #products {
+    width: 100%;
+  }
+  #products .container {
+    width: 100%;
+    height: auto;
+  }
+  #products .container .containerTop {
+    width: 100%;
+    height: auto;
+  }
+  #products .container .containerTop h2 {
+    font-family: "Mulish";
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 600;
+    margin: 16px 0;
+  }
+  #products .container .containerTop p {
+    width: 70%;
+    font-size: 13px;
+    font-weight: 15px;
+    font-weight: 400;
+  }
+  #products .container .containerBottom {
+    width: 100%;
+    height: auto;
+  }
+  #products .container .containerBottom .card {
+    width: 45%;
+    height: auto;
+  }
+  #products .container .containerBottom .card .yazi {
+    width: 100%;
+    height: auto;
+  }
+  #products .container .containerBottom .card .yazi .btn {
+    width: 100%;
+    height: auto;
+  }
+  #team {
+    width: 100%;
+  }
+  #team .container {
+    width: 100%;
+  }
+  #team .container .top {
+    width: 100%;
+  }
+  #team .container .top h2 {
+    font-size: 20px;
+    font-weight: 600;
+  }
+  #team .container .bottom {
+    width: 100%;
+    height: auto;
+  }
+  #team .container .bottom .card {
+    width: 45%;
+  }
+  #special {
+    width: 100%;
+  }
+  #special .service {
+    width: 100%;
+    height: auto;
+  }
+  #special .service .service_tittle {
+    width: 100%;
+    height: auto;
+  }
+  #special .service .service_tittle h2 {
+    font-size: 20px;
+    font-weight: 900;
+  }
+  #special .service .service_row {
+    height: auto;
+    width: 100%;
+  }
+  #special .service .service_row .card {
+    width: 45%;
+    height: auto;
+  }
+}
